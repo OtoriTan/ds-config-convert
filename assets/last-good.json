@@ -1,7 +1,7 @@
 {
   metaInfo: {
     updateLog: "基于 official,cealing 自动生成；新增 179 条规则，跳过 54 条官方已覆盖域名，删除 1 个服务端拒绝的 IP",
-    version: "202612090945",
+    version: "202612100718",
     id: "io.github.OtoriTan.dsconfig",
   },
   plugin: {
@@ -205,14 +205,14 @@
         "2a01:4f8:c2c:123f:64:5:36e6:4744": true,
       },
       "cdn-registry-1.docker.io": {
-        "34.192.177.240": true,
-        "54.236.130.140": true,
-        "100.25.76.100": true,
-        "18.233.33.183": true,
-        "3.208.251.245": true,
+        "32.199.21.222": true,
+        "52.200.229.84": true,
+        "3.214.189.82": true,
         "32.202.70.18": true,
-        "54.205.204.0": true,
+        "98.85.72.122": true,
         "98.88.58.181": true,
+        "3.229.54.15": true,
+        "52.6.192.2": true,
       },
       "*.githubusercontent.com": {
         "185.199.108.133": true,
@@ -234,12 +234,12 @@
         "185.199.111.154": true,
       },
       "registry.hub.docker.com": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "*.youtube-nocookie.com": {
         "142.251.189.206": {
@@ -302,8 +302,8 @@
         "34.111.108.175": true,
       },
       "copilot.microsoft.com": {
-        "2603:1061:14:76::1": true,
-        "150.171.109.115": true,
+        "2603:1061:14:90::1": true,
+        "150.171.109.146": true,
       },
       "docs-editor.proton.me": {
         "185.70.42.70": true,
@@ -344,14 +344,14 @@
         "140.82.114.17": true,
       },
       "registry-1.docker.io": {
-        "34.192.177.240": true,
-        "54.236.130.140": true,
-        "100.25.76.100": true,
-        "18.233.33.183": true,
-        "3.208.251.245": true,
+        "32.199.21.222": true,
+        "52.200.229.84": true,
+        "3.214.189.82": true,
         "32.202.70.18": true,
-        "54.205.204.0": true,
+        "98.85.72.122": true,
         "98.88.58.181": true,
+        "3.229.54.15": true,
+        "52.6.192.2": true,
       },
       "resources.github.com": {
         "185.199.108.133": true,
@@ -406,14 +406,14 @@
         "3.167.200.113": true,
       },
       "registry.docker.io": {
-        "34.192.177.240": true,
-        "54.236.130.140": true,
-        "100.25.76.100": true,
-        "18.233.33.183": true,
-        "3.208.251.245": true,
+        "32.199.21.222": true,
+        "52.200.229.84": true,
+        "3.214.189.82": true,
         "32.202.70.18": true,
-        "54.205.204.0": true,
+        "98.85.72.122": true,
         "98.88.58.181": true,
+        "3.229.54.15": true,
+        "52.6.192.2": true,
       },
       "support.github.com": {
         "185.199.108.133": true,
@@ -431,9 +431,9 @@
         "3.167.200.113": true,
       },
       "consent.yahoo.com": {
-        "100.50.127.152": true,
-        "184.196.229.90": true,
-        "54.227.143.196": true,
+        "35.163.223.17": true,
+        "35.84.161.201": true,
+        "52.25.63.110": true,
       },
       "forum.f-droid.org": {
         "37.218.242.53": true,
@@ -488,12 +488,12 @@
         "198.185.159.145": true,
       },
       "notary.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "open.spotify.com": {
         "2a01:4f8:c2c:123f:64:5:9765:c32a": true,
@@ -502,12 +502,12 @@
         "185.70.42.69": true,
       },
       "status.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "tamtam-lp*.ok.ru": {
         "217.20.158.136": true,
@@ -574,14 +574,14 @@
         "4.237.22.38": true,
       },
       "index.docker.io": {
-        "34.192.177.240": true,
-        "54.236.130.140": true,
-        "100.25.76.100": true,
-        "18.233.33.183": true,
-        "3.208.251.245": true,
+        "32.199.21.222": true,
+        "52.200.229.84": true,
+        "3.214.189.82": true,
         "32.202.70.18": true,
-        "54.205.204.0": true,
+        "98.85.72.122": true,
         "98.88.58.181": true,
+        "3.229.54.15": true,
+        "52.6.192.2": true,
       },
       "sp.nicovideo.jp": {
         "3.167.200.113": true,
@@ -620,44 +620,44 @@
         "216.66.8.43": true,
       },
       "auth.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "blog.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "docs.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "docs.proton.me": {
         "185.70.42.69": true,
       },
       "guce.yahoo.com": {
-        "100.50.127.152": true,
-        "184.196.229.90": true,
-        "54.227.143.196": true,
+        "35.163.223.17": true,
+        "35.84.161.201": true,
+        "52.25.63.110": true,
       },
       "hub.docker.com": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "lumo.proton.me": {
         "185.70.42.51": true,
@@ -738,23 +738,23 @@
         "172.64.146.116": true,
       },
       "get.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "sso.proton.me": {
         "185.70.42.20": true,
       },
       "www.docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "*archive.org": {
         "207.241.237.3": true,
@@ -957,12 +957,12 @@
         "89.222.127.8": true,
       },
       "docker.io": {
-        "2600:1f18:2148:bc00:4b36:af53:f877:e47e": true,
-        "2600:1f18:2148:bc01:2047:832f:a1c0:a6cf": true,
+        "2600:1f18:2148:bc00:5066:aadd:57e8:64a5": true,
+        "2600:1f18:2148:bc01:3f74:f1b1:8f5e:20ff": true,
         "2600:1f18:2148:bc02:ca02:1cbe:8c12:729b": true,
-        "3.217.157.175": true,
+        "44.215.226.239": true,
         "3.219.174.113": true,
-        "52.20.59.138": true,
+        "54.204.0.220": true,
       },
       "www.ok.ru": {
         "5.61.23.11": true,
@@ -1270,7 +1270,8 @@
       },
       "downloads.openwrt.org": {
         ".*": {
-          proxy: "openwrt.proxy.ustclug.org",
+          proxy: "mirrors.ustc.edu.cn/openwrt",
+          desc: "USTC 的 openwrt.proxy.ustclug.org 反代已下线，改用 USTC 镜像的 /openwrt 路径（与原站目录结构一致）",
         },
       },
       "fra-storage.proton.me": {
@@ -1349,8 +1350,8 @@
       },
       "ajax.googleapis.com": {
         ".*": {
-          proxy: "ajax.proxy.ustclug.org",
-          desc: "根据2026年4月24日时访问https://mirrors.ustc.edu.cn 的说明，修正internal v202604122348中指向ajax.lug.ustc.edu.cn的配置",
+          proxy: "ajax.loli.net",
+          desc: "USTC 的 ajax.proxy.ustclug.org 反代已下线（无解析），改用 ajax.loli.net；路径结构一致",
         },
       },
       "codeload.github.com": {
@@ -1386,11 +1387,6 @@
       "music.audiomack.com": {
         ".*": {
           sni: "",
-        },
-      },
-      "packages.elastic.co": {
-        ".*": {
-          proxy: "elastic.proxy.ustclug.org",
         },
       },
       "public.api.bsky.app": {
@@ -1514,7 +1510,8 @@
       },
       "ppa.launchpad.net": {
         ".*": {
-          proxy: "launchpad.proxy.ustclug.org",
+          proxy: "ppa.launchpadcontent.net",
+          desc: "USTC 的 launchpad.proxy.ustclug.org 反代已下线；Launchpad 官方已把 PPA 迁到 ppa.launchpadcontent.net，路径一致",
         },
       },
       "upld.e-hentai.org": {
@@ -1697,8 +1694,10 @@
         },
       },
       "repo1.maven.org": {
-        ".*": {
-          proxy: "maven.proxy.ustclug.org",
+        "^/maven2/(.*)$": {
+          replace: "^/maven2/(.*)$",
+          proxy: "https://maven.aliyun.com/repository/central/$1",
+          desc: "USTC 的 maven.proxy.ustclug.org 反代已下线，改用阿里云 Maven 中央仓库镜像（去掉原站 /maven2 前缀）",
         },
       },
       "sp.nicovideo.jp": {
@@ -2970,8 +2969,8 @@
       url: "https://ds-official-config.bestar.de5.net/remote_config.json5",
     },
     metaInfo: {
-      updateLog: "维基规则恢复证书校验：证书 SAN 覆盖 wikipedia/wikimedia/wikidata 等全部域名，移除 unVerifySsl",
-      version: 202611192245,
+      updateLog: "USTC 反代下线：ajax/ppa/openwrt/maven 改用可用镜像，elastic 规则先注释；镜像域名 gh.xxooo.cf、gh.jasonzeng.dev、raw.ihtw.moe 等无解析或超时，一并注释",
+      version: 202612092046,
       id: "official",
     },
   },
