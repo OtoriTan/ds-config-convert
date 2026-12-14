@@ -1,7 +1,7 @@
 {
   metaInfo: {
     updateLog: "基于 official,cealing 自动生成；新增 179 条规则，跳过 54 条官方已覆盖域名，删除 1 个服务端拒绝的 IP",
-    version: "202612132106",
+    version: "202612141417",
     id: "io.github.OtoriTan.dsconfig",
   },
   plugin: {
@@ -205,14 +205,14 @@
         "2a01:4f8:c2c:123f:64:5:36e6:4744": true,
       },
       "cdn-registry-1.docker.io": {
-        "184.196.134.133": true,
-        "52.204.171.245": true,
-        "3.208.251.245": true,
-        "32.199.21.222": true,
-        "54.210.248.85": true,
-        "98.87.125.143": true,
+        "184.194.21.123": true,
+        "34.192.177.240": true,
+        "18.233.33.183": true,
+        "3.215.124.157": true,
         "3.226.45.204": true,
-        "54.209.97.71": true,
+        "35.174.58.52": true,
+        "52.203.5.176": true,
+        "100.30.6.23": true,
       },
       "*.githubusercontent.com": {
         "185.199.108.133": true,
@@ -302,8 +302,8 @@
         "34.111.108.175": true,
       },
       "copilot.microsoft.com": {
-        "2603:1061:14:190::1": true,
-        "150.171.110.152": true,
+        "2603:1061:14:e4::1": true,
+        "150.171.109.229": true,
       },
       "docs-editor.proton.me": {
         "185.70.42.70": true,
@@ -344,14 +344,14 @@
         "140.82.114.17": true,
       },
       "registry-1.docker.io": {
-        "184.196.134.133": true,
-        "52.204.171.245": true,
-        "3.208.251.245": true,
-        "32.199.21.222": true,
-        "54.210.248.85": true,
-        "98.87.125.143": true,
+        "184.194.21.123": true,
+        "34.192.177.240": true,
+        "18.233.33.183": true,
+        "3.215.124.157": true,
         "3.226.45.204": true,
-        "54.209.97.71": true,
+        "35.174.58.52": true,
+        "52.203.5.176": true,
+        "100.30.6.23": true,
       },
       "resources.github.com": {
         "185.199.108.133": true,
@@ -406,14 +406,14 @@
         "3.167.200.113": true,
       },
       "registry.docker.io": {
-        "184.196.134.133": true,
-        "52.204.171.245": true,
-        "3.208.251.245": true,
-        "32.199.21.222": true,
-        "54.210.248.85": true,
-        "98.87.125.143": true,
+        "184.194.21.123": true,
+        "34.192.177.240": true,
+        "18.233.33.183": true,
+        "3.215.124.157": true,
         "3.226.45.204": true,
-        "54.209.97.71": true,
+        "35.174.58.52": true,
+        "52.203.5.176": true,
+        "100.30.6.23": true,
       },
       "support.github.com": {
         "185.199.108.133": true,
@@ -574,14 +574,14 @@
         "4.237.22.38": true,
       },
       "index.docker.io": {
-        "184.196.134.133": true,
-        "52.204.171.245": true,
-        "3.208.251.245": true,
-        "32.199.21.222": true,
-        "54.210.248.85": true,
-        "98.87.125.143": true,
+        "184.194.21.123": true,
+        "34.192.177.240": true,
+        "18.233.33.183": true,
+        "3.215.124.157": true,
         "3.226.45.204": true,
-        "54.209.97.71": true,
+        "35.174.58.52": true,
+        "52.203.5.176": true,
+        "100.30.6.23": true,
       },
       "sp.nicovideo.jp": {
         "3.167.200.113": true,
@@ -1030,7 +1030,6 @@
     intercepts: {
       "^.*(youtube.com|gstatic.com|youtube.nocookie.com|youtu.be|ggpht.com|i.ytimg.com|blogger.com|doodles.google|about.google|android.com|antigravity.google)$": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.google.cn",
         },
       },
@@ -1046,7 +1045,6 @@
       },
       "^(?!.*(translate-pa).google(?:apis|usercontent)?.com).*google(?:apis|usercontent)?.com$": {
         ".*": {
-          unVerifySsl: true,
           desc: "部分需要走其它代理的服务",
           sni: "www.google.cn",
         },
@@ -1081,7 +1079,6 @@
       },
       "^(registry-1|index)\\.docker\\.io$": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1092,7 +1089,6 @@
       },
       "external-content.duckduckgo.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1125,7 +1121,6 @@
       },
       "^.*\\.google\\.com(\\.\\w+)?$": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.google.cn",
         },
       },
@@ -1174,7 +1169,6 @@
       },
       "*.youtube-nocookie.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1286,7 +1280,6 @@
       },
       "update.greasyfork.org": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1322,7 +1315,6 @@
           desc: "采集数据，快速成功",
         },
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1343,7 +1335,6 @@
       },
       "*steamcommunity.com": {
         "^(?!/discussions|/Profile|/app.*/discussions).*$": {
-          unVerifySsl: true,
           desc: "讨论区锁区,考虑不拦截丢给彩蛋",
           sni: "baidu.com",
         },
@@ -1401,7 +1392,6 @@
       },
       "*.cdninstagram.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
@@ -1418,7 +1408,6 @@
       },
       "*onedrive.live.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1526,7 +1515,6 @@
       },
       "*.googleapis.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.google.cn",
         },
       },
@@ -1632,7 +1620,6 @@
       },
       "*.instagram.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
@@ -1658,7 +1645,6 @@
       },
       "*duckduckgo.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1717,13 +1703,11 @@
       },
       "*.gravatar.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
       "*apkmirror.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -1749,7 +1733,6 @@
       },
       "*startpage.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.baidu.com",
         },
       },
@@ -1839,12 +1822,6 @@
           desc: "reCAPTCHA 静态资源走国内镜像，与下方 www.gstatic.com 的同源规则配套",
         },
       },
-      "*.intercom.io": {
-        ".*": {
-          unVerifySsl: true,
-          sni: "g.cn",
-        },
-      },
       "*.windows.net": {
         ".*": {
           unVerifySsl: true,
@@ -1853,7 +1830,6 @@
       },
       "*.youtube.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1950,7 +1926,6 @@
       },
       "*archive.org": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1976,13 +1951,11 @@
       },
       "*dropbox.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
       "*f-droid.org": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2063,7 +2036,6 @@
       },
       "*.ggpht.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2080,7 +2052,6 @@
       },
       "*.pximg.net": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2159,13 +2130,11 @@
       },
       "i.ytimg.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
       "*.youtu.be": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
