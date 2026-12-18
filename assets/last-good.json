@@ -1,7 +1,7 @@
 {
   metaInfo: {
     updateLog: "基于 official,cealing 自动生成；新增 179 条规则，跳过 54 条官方已覆盖域名，删除 1 个服务端拒绝的 IP",
-    version: "202612181256",
+    version: "202612182251",
     id: "io.github.OtoriTan.dsconfig",
   },
   plugin: {
@@ -172,6 +172,14 @@
       "production.cloudflare.docker.com": {
         "104.16.100.215": true,
       },
+      "viewscreen.githubusercontent.com": {
+        "140.82.112.21": true,
+        "140.82.112.22": true,
+        "140.82.113.21": true,
+        "140.82.113.22": true,
+        "140.82.114.21": true,
+        "140.82.114.22": true,
+      },
       "external-content.duckduckgo.com": {
         "20.43.160.189": true,
       },
@@ -205,14 +213,14 @@
         "2a01:4f8:c2c:123f:64:5:36e6:4744": true,
       },
       "cdn-registry-1.docker.io": {
-        "34.192.177.240": true,
-        "32.201.170.13": true,
-        "52.200.229.84": true,
-        "3.230.226.18": true,
-        "44.218.40.77": true,
-        "52.2.178.146": true,
-        "54.163.9.144": true,
-        "98.86.33.17": true,
+        "100.57.242.138": true,
+        "107.20.224.235": true,
+        "3.216.164.230": true,
+        "32.196.12.193": true,
+        "52.21.188.186": true,
+        "54.165.201.65": true,
+        "3.226.45.204": true,
+        "52.86.93.229": true,
       },
       "*.githubusercontent.com": {
         "185.199.108.133": true,
@@ -302,8 +310,8 @@
         "34.111.108.175": true,
       },
       "copilot.microsoft.com": {
-        "2603:1061:14:96::1": true,
-        "150.171.109.149": true,
+        "2603:1061:14:195::1": true,
+        "150.171.110.150": true,
       },
       "docs-editor.proton.me": {
         "185.70.42.70": true,
@@ -344,14 +352,14 @@
         "140.82.114.17": true,
       },
       "registry-1.docker.io": {
-        "34.192.177.240": true,
-        "32.201.170.13": true,
-        "52.200.229.84": true,
-        "3.230.226.18": true,
-        "44.218.40.77": true,
-        "52.2.178.146": true,
-        "54.163.9.144": true,
-        "98.86.33.17": true,
+        "100.57.242.138": true,
+        "107.20.224.235": true,
+        "3.216.164.230": true,
+        "32.196.12.193": true,
+        "52.21.188.186": true,
+        "54.165.201.65": true,
+        "3.226.45.204": true,
+        "52.86.93.229": true,
       },
       "resources.github.com": {
         "185.199.108.133": true,
@@ -406,14 +414,14 @@
         "3.167.200.113": true,
       },
       "registry.docker.io": {
-        "34.192.177.240": true,
-        "32.201.170.13": true,
-        "52.200.229.84": true,
-        "3.230.226.18": true,
-        "44.218.40.77": true,
-        "52.2.178.146": true,
-        "54.163.9.144": true,
-        "98.86.33.17": true,
+        "100.57.242.138": true,
+        "107.20.224.235": true,
+        "3.216.164.230": true,
+        "32.196.12.193": true,
+        "52.21.188.186": true,
+        "54.165.201.65": true,
+        "3.226.45.204": true,
+        "52.86.93.229": true,
       },
       "support.github.com": {
         "185.199.108.133": true,
@@ -574,14 +582,14 @@
         "4.237.22.38": true,
       },
       "index.docker.io": {
-        "34.192.177.240": true,
-        "32.201.170.13": true,
-        "52.200.229.84": true,
-        "3.230.226.18": true,
-        "44.218.40.77": true,
-        "52.2.178.146": true,
-        "54.163.9.144": true,
-        "98.86.33.17": true,
+        "100.57.242.138": true,
+        "107.20.224.235": true,
+        "3.216.164.230": true,
+        "32.196.12.193": true,
+        "52.21.188.186": true,
+        "54.165.201.65": true,
+        "3.226.45.204": true,
+        "52.86.93.229": true,
       },
       "sp.nicovideo.jp": {
         "3.167.200.113": true,
@@ -1088,6 +1096,16 @@
       "production.cloudflare.docker.com": {
         ".*": {
           sni: "baidu.com",
+        },
+      },
+      "viewscreen.githubusercontent.com": {
+        ".*": {
+          requestReplace: {
+            headers: {
+              "accept-language": "en-US,en;q=0.8",
+            },
+          },
+          sni: "viewscreen.githubusercontent.com",
         },
       },
       "external-content.duckduckgo.com": {
@@ -2969,8 +2987,8 @@
       url: "https://ds-official-config.bestar.de5.net/remote_config.json5",
     },
     metaInfo: {
-      updateLog: "回退 1e2c5af：恢复 25 条 SNI 伪装规则（Google/YouTube 等）的 unVerifySsl 与 intercom 规则；这些规则用伪装 SNI 连接，证书不覆盖真实域名，移除豁免会导致 UNABLE_TO_VERIFY_LEAF_SIGNATURE / ERR_TLS_CERT_ALTNAME_INVALID",
-      version: 202612161528,
+      updateLog: "修复 viewscreen.githubusercontent.com（GitHub Mermaid 流程图渲染）：该域名指向 GitHub 边缘 140.82.112-114.21/22，不走 Fastly，单独配置预设 IP 与真实 SNI，避免沿用 *.githubusercontent.com 的 Fastly 预设 IP 导致 Fastly 500 / 证书不匹配",
+      version: 202612182231,
       id: "official",
     },
   },
